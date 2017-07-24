@@ -2,11 +2,11 @@ Main.js has no functions of its own. It starts the Screeps processing loop.
 
     module.exports.loop = function ()
 
-Currently instantiates the '[BrainController](BrainController)',
+Currently instantiates the '[[BrainController|BrainController.js]]',
 and runs the functions in the brain titled:
 
-[[controllerBrain|BrainController]].processStimuli();
-<br/>[[controllerBrain|BrainController]].takeAction();
+[[controllerBrain|BrainController.js]].processStimuli();
+<br/>[[controllerBrain|BrainController.js]].takeAction();
 
 Additionally, the main.js has rudimentary tower defense code in place to focus fire on the nearest hostile.
 
