@@ -1,4 +1,3 @@
-# BrainController.js
 The job of this class is two-fold:
 1. Properly handle the memory objects required for the rest of the AI to run properly (processStimuli).
 2. Begin the process of directing the game's creeps (takeAction)
