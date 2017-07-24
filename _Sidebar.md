@@ -1,2 +1,2 @@
-### [[Main.js|main.js]]
---[[BrainController.js|BrainController.js]]
+* [[Main.js|main.js]]
+* --[[BrainController.js|BrainController.js]]
