@@ -11,6 +11,8 @@ Process stimuli consists of three parts
 2. Instantiating the required memory elements for the rest of the AI to run properly <br/> (initializeMemory).
 3. 'Scanning' the elements of the game into memory objects <br/> (done by instantiating and calling the [[GameController|GameController]].[[scanRooms|GameController.scanRooms]])
 
+takeAction then directs the [[GameController|GameController]] to perform the function '[[run|GameController.run]]'
+
 ## BrainController.js contains the following functions:
 
 ### These are accessible to outside calls (see [[main.js|main.js]]):
