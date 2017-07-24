@@ -5,4 +5,5 @@ and runs the functions in the brain titled:
     controllerBrain.takeAction();
 
 Additionally, the main.js has rudimentary tower defense code in place to focus fire on the nearest hostile.
+
 However, this will move to its own separate class with more complex logic in the near future.
