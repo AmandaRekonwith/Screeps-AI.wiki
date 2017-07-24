@@ -1,3 +1,7 @@
+Main.js has no functions of its own. It starts the Screeps processing loop.
+
+    module.exports.loop = function ()
+
 Currently instantiates the 'BrainController',
 and runs the functions in the brain titled:
 
