@@ -6,7 +6,7 @@ Currently instantiates the '[BrainController](BrainController)',
 and runs the functions in the brain titled:
 
 [[controllerBrain|BrainController]].processStimuli();
-[[controllerBrain|BrainController]].takeAction();
+<br/>[[controllerBrain|BrainController]].takeAction();
 
 Additionally, the main.js has rudimentary tower defense code in place to focus fire on the nearest hostile.
 
