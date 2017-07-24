@@ -1,8 +1,9 @@
+## Objective
 The job of this class is two-fold:
 1. Properly handle the memory objects required for the rest of the AI to run properly (processStimuli).
 2. Begin the process of directing the game's creeps (takeAction)
 
-# Logic
+## Logic
 The brain is directed by [[main.js|main.js]] to processStimuli and then takeAction.
 
 Process stimuli consists of three parts
