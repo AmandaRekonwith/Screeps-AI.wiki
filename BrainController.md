@@ -7,7 +7,7 @@ The job of this class is two-fold:
 The brain is directed by [[main.js|main.js]] to processStimuli and then takeAction.
 
 Process stimuli consists of three parts
-1. Deleting existing memory elements that may have changed (brainwash -> deleteALLMemoryOnFirstRun).
+1. Deleting existing memory elements that may have changed <br/> (brainwash -> deleteALLMemoryOnFirstRun).
 2. Instantiating the required memory elements for the rest of the AI to run properly (initializeMemory).
 3. 'Scanning' the elements of the game into memory objects (done by calling the [[GameController|GameController]].[[scanRooms|GameController.scanRooms]])
 
